@@ -1,0 +1,6 @@
+flights.csv
+flights_enriched.csv
+data_final/flights_base_final.csv
+.ipynb_checkpoints/
+.DS_Store
+*.url
